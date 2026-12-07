@@ -1,5 +1,20 @@
 # 🤖 Mysuru Mitra AI
 
+![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-Framework-black?logo=flask&logoColor=white)
+![Gemini AI](https://img.shields.io/badge/Google-Gemini_AI-8E75B2?logo=googlegemini&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-orange?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-blue?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-yellow?logo=javascript&logoColor=black)
+![Status](https://img.shields.io/badge/Project-Active-success)
+![License](https://img.shields.io/badge/License-Not_Specified-lightgrey)
+
+### YOUR SMART GUIDE TO MYSURU ❤️
+
+![Mysuru Mitra AI Banner](images/banner.png)
+
+# 🤖 Mysuru Mitra AI
+
 ### YOUR SMART GUIDE TO MYSURU ❤️
 
 ![Mysuru Mitra AI Banner](images/banner.png)
