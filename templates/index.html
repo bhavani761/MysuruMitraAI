@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mysuru Mitra AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">🌸 Mysuru Mitra AI</div>
+    <span class="online">● AI Assistant Online</span>
+</header>
+
+<section class="hero">
+    <p class="tagline">YOUR SMART GUIDE TO MYSURU</p>
+    <h1>Discover <span>Mysuru</span> with AI</h1>
+    <p class="subtitle">
+        Explore famous places, hostels, colleges, restaurants,
+        history and everything about Mysuru.
+    </p>
+</section>
+
+<main class="chat-container">
+
+    <div class="chat-heading">
+        <div class="bot-avatar">🤖</div>
+        <div>
+            <h2>Mysuru Mitra</h2>
+            <p>Text and Voice AI Assistant</p>
+        </div>
+    </div>
+
+    <div class="language-area">
+        <label for="voiceLanguage">Voice Language:</label>
+        <select id="voiceLanguage">
+            <option value="en-IN">English</option>
+            <option value="kn-IN">ಕನ್ನಡ</option>
+            <option value="hi-IN">हिन्दी</option>
+        </select>
+    </div>
+
+    <div class="chat-messages" id="chatMessages">
+
+        <div class="message bot">
+            <div class="avatar">🤖</div>
+            <div class="bubble">
+                Namaskara! 🙏 Welcome to Mysuru Mitra AI.
+
+                I can help you discover everything about Mysuru.
+
+                You can type or speak your questions!
+            </div>
+        </div>
+
+    </div>
+
+    <div class="suggestions">
+        <button onclick="askQuestion('What are the famous places in Mysuru?')">
+            🏰 Famous Places
+        </button>
+
+        <button onclick="askQuestion('Tell me about girls hostels in Mysuru')">
+            🏠 Hostels
+        </button>
+
+        <button onclick="askQuestion('Best engineering colleges in Mysuru')">
+            🎓 Colleges
+        </button>
+
+        <button onclick="askQuestion('What food is Mysuru famous for?')">
+            🍛 Famous Food
+        </button>
+    </div>
+
+    <div class="input-area">
+
+        <button id="micButton"
+                class="mic-button"
+                onclick="startVoiceRecognition()"
+                title="Speak your question">
+            🎤
+        </button>
+
+        <input
+            type="text"
+            id="userInput"
+            placeholder="Type or speak about Mysuru..."
+            autocomplete="off"
+        >
+
+        <button id="sendButton" onclick="sendMessage()">➤</button>
+
+    </div>
+
+    <div id="voiceStatus" class="voice-status">
+        Click the microphone to speak
+    </div>
+
+    <div class="voice-options">
+        <label>
+            <input type="checkbox" id="autoSpeak" checked>
+            Automatically speak AI answers
+        </label>
+    </div>
+
+    <p class="footer-note">
+        Powered by Gemini AI | Mysuru, Karnataka ❤️
+    </p>
+
+</main>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
