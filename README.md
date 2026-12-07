@@ -1,4 +1,4 @@
-
+![Mysuru Mitra AI Banner](images/banner.png)
 # 🌸 Mysuru Mitra AI
 
 ### Your Smart AI Guide to Mysuru, Karnataka
